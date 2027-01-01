@@ -30,4 +30,4 @@ I am a first-year B.Tech student in CSE (AI & ML).
 - Smart Study Planner
 
 ## Contact
-GitHub: 
+GitHub: https://github.com/aishwaryasegu09 
