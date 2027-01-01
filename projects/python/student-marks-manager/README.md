@@ -17,3 +17,12 @@ py student_marks_manager.py
 
 ## Language Used
 Python 3
+
+## Sample Output
+
+```text
+Enter student name: Ravi
+Enter marks: 85
+Student Name: Ravi
+Marks: 85
+Result: Pass
