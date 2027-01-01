@@ -18,3 +18,11 @@ It performs basic arithmetic operations.
 
 ## Language Used
 Python 3
+
+## Sample Output
+
+```text
+Enter first number: 10
+Enter second number: 5
+Choose operation: +
+Result: 15
