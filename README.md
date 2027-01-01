@@ -17,7 +17,17 @@ I am a first-year B.Tech student in CSE (AI & ML).
 - Build useful projects.
 
 ## Projects
-More projects will be added here.
+
+### Python Projects
+- Calculator
+- Student Marks Manager
+
+### Web Design Projects
+- Profile Website
+- Product Landing Page
+
+### AI-Assisted Project
+- Smart Study Planner
 
 ## Contact
 GitHub: Add your GitHub profile link here.
